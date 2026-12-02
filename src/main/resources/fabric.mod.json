@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "anchor_optimizer",
+  "version": "${version}",
+  "name": "Anchor Optimizer",
+  "description": "Anchor Optimizer - client-side fast right-click optimization.",
+  "authors": ["Kai"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.rightclickmod.RightClickModClient"],
+    "modmenu": ["com.rightclickmod.config.RightClickModMenu"]
+  },
+  "mixins": ["rightclickmod.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "fabric-api": "*",
+    "minecraft": "~26.2",
+    "java": ">=25"
+  }
+}

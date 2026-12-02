@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "com.rightclickmod.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [],
+  "client": ["client.FastRightClickMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
